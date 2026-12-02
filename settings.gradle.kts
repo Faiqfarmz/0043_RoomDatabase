@@ -1,3 +1,4 @@
+
 pluginManagement {
     repositories {
         google {
@@ -22,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RoomDatabase"
+rootProject.name = "Pertemuan9"
 include(":app")
